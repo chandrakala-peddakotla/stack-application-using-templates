@@ -39,7 +39,7 @@ IMPLEMENT-STACK-APPLICATION-USING-TEMPLATES/
 
 - **Programming Language:** C++
 - **Concepts:** Class Templates, OOP, Stack Data Structure, LIFO
-- **Compiler:** GCC (g++)
+- **Compiler:** G++ (GNU C++ Compiler)
 - **IDE:** Visual Studio Code
 
 ## ⚙️ Compilation and Execution
